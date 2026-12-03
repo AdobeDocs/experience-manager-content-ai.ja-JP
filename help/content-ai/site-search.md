@@ -18,7 +18,7 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1437'
 ht-degree: 100%
 ---
